@@ -1,0 +1,27 @@
+*/
+The Lamp Corridor
+
+*//
+
+
+#include <stdio.h>
+int main() {
+    int n, count = 0;
+    scanf("%d", &n);
+    for(int i = 1; i <= n; i++) {
+        int flag = 0;
+        for(int j = 1; j * j <= i; j++) {
+            if(j * j == i) {
+                flag = 1;
+                break;
+            }
+        }
+        if(flag == 1) {
+            printf("%d ", i);
+            count++;
+        }
+    }
+    printf("\n%d", count);
+    return 0;
+}
+*/
