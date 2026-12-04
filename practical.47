@@ -1,0 +1,25 @@
+*/
+
+
+Factorial of a number using function
+
+
+*/
+
+int fact(int n){
+    if(n==0){
+        return 1;
+    }
+    while(n>0){
+        return n*fact(n-1);
+    }
+}
+void factorial(int n)
+{
+    int n;
+    scanf("%d",&n);
+    int res=fact(n);
+    printf("%d",res);
+}
+
+*//
